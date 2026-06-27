@@ -1,0 +1,15 @@
+const curiosidades = [
+    "Eu sei fazer uma receita incrível de sanduiche natural.",
+    "Meu maior sonho de vida é trabalhar com animação profissional.",
+    "Tenho um talento inútil: eu sei descascar laranjas muito bem |eu não gosto de laranjas|.",
+    "Meus animais favoritos no mundo todo são Cobras e Aranhas |acho ambos lindos|.",
+    "Uma vez eu quase quebrei o joelho sosinho, e nem foi culpa minha."
+];
+
+function sortearCuriosidade() {
+    const indiceAleatorio = Math.floor(Math.random() * curiosidades.length);
+    
+const textoSorteado = curiosidades[indiceAleatorio];
+    
+document.getElementById('mensagem-curiosidade').innerText = "✨ " + textoSorteado + " ✨";
+}
